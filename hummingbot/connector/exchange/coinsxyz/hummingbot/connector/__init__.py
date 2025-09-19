@@ -1,1 +1,0 @@
-# Hummingbot connector package initialization
